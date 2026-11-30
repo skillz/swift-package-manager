@@ -1,8 +1,9 @@
 # Third-party frameworks in the Skillz Swift package
 
-The Skillz package embeds these frameworks unmodified, because Skillz.framework loads them at
-launch. They are the binaries the matching CocoaPods install. Each one is under its own license;
-the texts are in this folder.
+The Skillz package embeds these frameworks because Skillz.framework loads them at launch. They are
+the binaries the matching CocoaPods install, with one change: architectures the App Store rejects
+in an iOS device slice (such as arm64e and armv7) are removed, which CocoaPods otherwise did when
+the app was built. Each framework is under its own license; the texts are in this folder.
 
 | Framework | Version | Source | License | File |
 | --- | --- | --- | --- | --- |
